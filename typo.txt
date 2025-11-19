@@ -1,0 +1,15 @@
+# 阴间错误集锦
+
+唉，python 。
+
+1. tensor 的直接赋值是引用传递。
+
+2. dtype 不一样然后精度爆炸。
+
+3. device 不一样然后 RE 。
+
+4. tensor 的 shape 有问题，但是因为 broadcast 不会 RE ，然后就爆了。
+
+5. autograd 用了不清。
+
+6. tensor 运算的时候不打括号，然后调用子方法的时候优先级爆了。
